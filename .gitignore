@@ -1,0 +1,38 @@
+# ── Jupyter / notebook outputs ──────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+notebook/.ipynb_checkpoints/
+
+# executed / converted copies (not needed in repo)
+*_executed.ipynb
+*.html
+
+# ── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ─────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── OS / editor files ────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Temp / scratch ───────────────────────────────────────
+fix_path.py
+*.log
+*.tmp

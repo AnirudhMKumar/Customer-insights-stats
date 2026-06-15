@@ -64,10 +64,6 @@ stats_proj/
 ├── notebook/
 │   └── Customer_Insights_Analysis.ipynb   ← main analysis notebook
 │
-├── docs/
-│   ├── Statistics_Mini_Project.md         ← project brief
-│   └── Marks_system.md                    ← evaluation rubric
-│
 ├── requirements.txt                        ← Python dependencies
 ├── .gitignore
 └── README.md
